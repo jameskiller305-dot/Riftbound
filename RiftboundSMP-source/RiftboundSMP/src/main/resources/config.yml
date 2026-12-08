@@ -1,0 +1,106 @@
+# Riftbound SMP configuration.
+# Every value marked [OWNER APPROVAL] is a placeholder balance number, NOT approved.
+lives:
+  starting: 3
+  reveal-fractured-minutes: 10
+  reveal-forsaken-minutes: 5
+weapons:
+  voidreaper:
+    ability-cooldown: 12      # from spec
+    ultimate-cooldown: 90     # from spec
+    ability-damage: 6.0       # [OWNER APPROVAL]
+    ability-range: 14.0       # [OWNER APPROVAL]
+    ultimate-damage: 14.0     # [OWNER APPROVAL]
+    ultimate-radius: 7.0      # [OWNER APPROVAL]
+  stormbreaker:
+    ability-cooldown: 10
+    ultimate-cooldown: 75
+    dash-strength: 1.9        # [OWNER APPROVAL]
+    lightning-damage: 7.0     # [OWNER APPROVAL]
+    ultimate-radius: 8.0      # [OWNER APPROVAL]
+    ultimate-strikes: 6       # [OWNER APPROVAL]
+  bloodmoon:
+    ability-cooldown: 12
+    ultimate-cooldown: 100
+    ability-damage: 5.0       # [OWNER APPROVAL]
+    ultimate-duration-seconds: 8   # from spec
+    ultimate-bonus-multiplier: 1.3 # [OWNER APPROVAL]
+    ultimate-lifesteal: 0.3        # [OWNER APPROVAL]
+  frostbite:
+    ability-cooldown: 14
+    ultimate-cooldown: 90
+    ultimate-damage: 8.0      # [OWNER APPROVAL]
+    ultimate-radius: 8.0      # [OWNER APPROVAL]
+  solstice:
+    ability-cooldown: 10
+    ultimate-cooldown: 85
+    ability-damage: 6.0            # [OWNER APPROVAL]
+    energy-damage-bonus: 0.6       # [OWNER APPROVAL] per Solar Energy
+    ultimate-damage: 14.0          # [OWNER APPROVAL]
+    ultimate-radius: 5.0           # [OWNER APPROVAL]
+  soulcleaver:
+    ability-cooldown: 8
+    ultimate-cooldown: 60
+    ability-damage: 6.0            # [OWNER APPROVAL]
+    ultimate-base-damage: 6.0      # [OWNER APPROVAL]
+    ultimate-damage-per-soul: 3.0  # [OWNER APPROVAL]
+  riftwalker:
+    ability-cooldown: 8
+    ultimate-cooldown: 80
+    step-distance: 8.0             # [OWNER APPROVAL]
+    ultimate-damage: 8.0           # [OWNER APPROVAL]
+    ultimate-radius: 12.0          # [OWNER APPROVAL]
+    ultimate-max-targets: 6        # [OWNER APPROVAL]
+  plaguebringer:
+    ability-cooldown: 14
+    ultimate-cooldown: 90
+    infection-seconds: 60          # [OWNER APPROVAL]
+    cloud-radius: 4.0              # [OWNER APPROVAL]
+    cloud-tick-damage: 1.0         # [OWNER APPROVAL]
+    ultimate-tick-damage: 1.5      # [OWNER APPROVAL]
+    spread-radius: 5.0             # [OWNER APPROVAL]
+  eclipse:
+    ability-cooldown: 12
+    ultimate-cooldown: 90
+    backstab-multiplier: 1.5       # [OWNER APPROVAL]
+    ultimate-radius: 10.0          # [OWNER APPROVAL]
+  cataclysm:
+    ability-cooldown: 12
+    ultimate-cooldown: 100
+    impact-bonus-per-stack: 0.05   # [OWNER APPROVAL]
+    slam-radius: 6.0               # [OWNER APPROVAL]
+    slam-damage: 6.0               # [OWNER APPROVAL]
+    ultimate-radius: 10.0          # [OWNER APPROVAL]
+    ultimate-damage: 14.0          # [OWNER APPROVAL]
+  widowmaker:
+    ability-cooldown: 10
+    ultimate-cooldown: 80
+    bolt-range: 40.0               # [OWNER APPROVAL]
+    bolt-damage: 4.0               # [OWNER APPROVAL]
+    root-ticks: 40                 # [OWNER APPROVAL]
+    sentence-range: 50.0           # [OWNER APPROVAL]
+    sentence-damage-multiplier: 1.5 # [OWNER APPROVAL]
+relics:
+  cooldown-seconds: 45             # [OWNER APPROVAL]
+  rift-shard-damage: 6.0           # [OWNER APPROVAL]
+  voidglass-ticks: 200             # [OWNER APPROVAL] configurable Resistance II duration
+  signet-ticks: 200                # [OWNER APPROVAL]
+  hourglass-radius: 8              # [OWNER APPROVAL]
+  hourglass-ticks: 80              # [OWNER APPROVAL]
+  lantern-radius: 20               # [OWNER APPROVAL]
+  dust-heal: 10                    # [OWNER APPROVAL]
+  dust-food: 10                    # [OWNER APPROVAL]
+  ash-radius: 6                    # [OWNER APPROVAL]
+  ash-damage: 4                    # [OWNER APPROVAL]
+  chain-radius: 8                  # [OWNER APPROVAL]
+revival:
+  max-distance: 5
+  channel-seconds: 9               # [OWNER APPROVAL]
+  echo-cost: 1                     # [OWNER APPROVAL]
+  ash-cost: 1                      # [OWNER APPROVAL]
+  core-cooldown-minutes: 60        # [OWNER APPROVAL] per Core, limits repeat revivals
+  allow-below-max: false           # false = only Riftbanished (0 lives) can be revived
+  mass-max-uses: 1                 # [OWNER APPROVAL]
+  mass-channel-seconds: 15         # [OWNER APPROVAL]
+  mass-vessel: heart_of_the_rift   # [OWNER APPROVAL] which item is the "special vessel"
+  mass-sacrifice: first_core       # [OWNER APPROVAL] the irreplaceable sacrifice

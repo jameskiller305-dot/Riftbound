@@ -1,0 +1,21 @@
+name: RiftboundSMP
+version: '${version}'
+main: com.riftbound.smp.RiftboundPlugin
+api-version: '1.21'
+description: Riftbound SMP - Break the Rift. Become the Legend.
+commands:
+  riftbound:
+    description: Riftbound admin command
+    aliases: [rb]
+    usage: /riftbound <give|cooldown|doomsday|lives|reload>
+  revive:
+    description: Perform a revival ritual at an altar
+    usage: /revive <player|mass>
+    permission: riftbound.revive
+permissions:
+  riftbound.revive:
+    description: Perform revival rituals
+    default: true
+  riftbound.admin:
+    description: Access to all Riftbound admin commands
+    default: op
