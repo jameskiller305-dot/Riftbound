@@ -15,8 +15,21 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.14
-      - run: gradle build --stacktrace
+      - name: Build
+        run: |
+          FILE=$(find . -name settings.gradle.kts | head -n1)
+          if [ -z "$FILE" ]; then
+            echo "settings.gradle.kts was not uploaded. Files in repo:"
+            find . -not -path './.git/*' -type f | head -50
+            exit 1
+          fi
+          DIR=$(dirname "$FILE")
+          echo "Building in $DIR"
+          cd "$DIR"
+          gradle build --stacktrace
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          cp build/libs/RiftboundSMP.jar "$GITHUB_WORKSPACE/out/"
       - uses: actions/upload-artifact@v4
         with:
           name: RiftboundSMP
-          path: build/libs/RiftboundSMP.jar
+          path: out/RiftboundSMP.jar
